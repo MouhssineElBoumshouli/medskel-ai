@@ -11,7 +11,7 @@ A photo of the back of the eye goes in. A U-Net marks every vessel pixel. MedSke
 
 <p align="center"><img src="docs/assets/pipeline.svg" alt="Pipeline: fundus photo, U-Net vessel mask, MedSkel centre lines, measurements" width="900"></p>
 
-Built for the course *Neural Networks and Deep Learning* (EIDIA, Euromed University of Fes, Prof. N. Joudar). Research prototype: not a medical device, no diagnosis.
+Built for the course *Neural Networks and Deep Learning* (EIDIA, Euromed University of Fes, Prof. Karim El Moutaoukil). Research prototype: not a medical device, no diagnosis.
 
 ## Results at a glance
 
